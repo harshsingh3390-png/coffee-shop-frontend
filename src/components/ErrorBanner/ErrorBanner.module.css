@@ -1,0 +1,48 @@
+.banner {
+  background: linear-gradient(90deg, rgba(239,68,68,0.08), rgba(239,68,68,0.02));
+  color: var(--color-text);
+  padding: var(--spacing-lg);
+  border-radius: calc(var(--radius-md) + 4px);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-lg);
+  border: 1px solid rgba(239,68,68,0.2);
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  flex: 1;
+}
+
+.icon {
+  font-size: 1.5rem;
+}
+
+.message {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.closeBtn {
+  background: rgba(255,255,255,0.04);
+  color: var(--color-text);
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 700;
+  transition: transform 0.12s ease, background 0.12s ease;
+}
+
+.closeBtn:hover {
+  transform: scale(1.04);
+  background: rgba(255,255,255,0.06);
+}

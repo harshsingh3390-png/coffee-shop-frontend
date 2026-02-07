@@ -1,0 +1,13 @@
+.card {
+  background: var(--color-surface);
+  border-radius: calc(var(--radius-md) + 6px);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: 1px solid var(--color-border);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
